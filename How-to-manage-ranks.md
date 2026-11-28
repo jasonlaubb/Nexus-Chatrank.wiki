@@ -18,6 +18,10 @@ Remove rank(s) from a player.
 
 4. /chatrank_clear <player>
 
-Remove all ranks that the player have.
+Remove all ranks that the player has.
+
+5. /chatrank_list <player>
+
+List all ranks that the player has.
 
 <img alt="image" src="https://github.com/user-attachments/assets/4d04f2e1-50d5-4898-b258-e7eb37c1627d" />

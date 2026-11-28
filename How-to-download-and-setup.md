@@ -1,3 +1,3 @@
 # Download
 
-Download from our website: [Click here](bit.ly/nexus-chatrank)
+Download from our website: [Click here](https://bit.ly/nexus-chatrank)
